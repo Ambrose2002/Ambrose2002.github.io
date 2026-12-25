@@ -98,7 +98,7 @@ body {
 .aside { font-size: 26px; color: #5a4750; margin: 16px 0 0; }
 .polaroids { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 26px; margin-top: 8px; }
 .polaroid {
-  margin: 0; background: #fff; padding: 12px 12px 8px; border: 1.5px solid #e9d8dd;
+  margin: 0; background: #fff; padding: 12px; border: 1.5px solid #e9d8dd;
   box-shadow: 2px 6px 14px rgba(90, 50, 65, 0.16); position: relative;
   transition: transform 0.35s ease;
 }
