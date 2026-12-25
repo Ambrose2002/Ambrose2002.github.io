@@ -22,6 +22,7 @@ body {
 }
 .hand { font-family: "Caveat", cursive; }
 .page { max-width: 880px; margin: 0 auto; padding: 24px 18px 72px; }
+.hero-tag { font-size: 27px; color: var(--pencil); text-align: center; margin: 26px 0 4px; }
 .mono-tag {
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
   font-size: 13px; color: var(--pencil); text-align: center; margin: 26px 0 4px;
