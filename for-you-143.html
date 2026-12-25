@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="A hand-coded note, for you.">
+    <title>for you, always</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="for-you-143.css?v=2">
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero" aria-label="A note for you">
+        <p class="mono-tag">git commit -m "a note, just for you"</p>
+        <h1 class="hand hero-title">for you, <span class="fill-in">[[her name / nickname]]</span></h1>
+        <svg class="doodle hero-heart draw" viewBox="0 0 100 92" aria-hidden="true">
+          <path d="M50 84 C20 62 8 44 8 29 C8 15 18 6 30 6 C39 6 47 11 50 19 C53 11 61 6 70 6 C82 6 92 15 92 29 C92 44 80 62 50 84 Z" fill="none"/>
+        </svg>
+        <div class="floaties" aria-hidden="true">
+          <svg class="floaty f1" viewBox="0 0 100 92"><path d="M50 84 C20 62 8 44 8 29 C8 15 18 6 30 6 C39 6 47 11 50 19 C53 11 61 6 70 6 C82 6 92 15 92 29 C92 44 80 62 50 84 Z"/></svg>
+          <svg class="floaty f2" viewBox="0 0 24 24"><path d="M12 2 L14.6 9.2 L22 9.4 L16.2 13.8 L18.2 21 L12 16.9 L5.8 21 L7.8 13.8 L2 9.4 L9.4 9.2 Z"/></svg>
+          <svg class="floaty f3" viewBox="0 0 100 92"><path d="M50 84 C20 62 8 44 8 29 C8 15 18 6 30 6 C39 6 47 11 50 19 C53 11 61 6 70 6 C82 6 92 15 92 29 C92 44 80 62 50 84 Z"/></svg>
+          <svg class="floaty f4" viewBox="0 0 24 24"><path d="M12 2 L14.6 9.2 L22 9.4 L16.2 13.8 L18.2 21 L12 16.9 L5.8 21 L7.8 13.8 L2 9.4 L9.4 9.2 Z"/></svg>
+          <svg class="floaty f5" viewBox="0 0 100 92"><path d="M50 84 C20 62 8 44 8 29 C8 15 18 6 30 6 C39 6 47 11 50 19 C53 11 61 6 70 6 C82 6 92 15 92 29 C92 44 80 62 50 84 Z"/></svg>
+        </div>
+        <p class="hero-sub hand">[[one short line from you, before she scrolls — e.g. "I messed up, and you deserved this page a long time ago."]]</p>
+        <p class="scroll-hint" aria-hidden="true">
+          <span class="hand">scroll, beautiful</span>
+          <svg class="doodle draw" viewBox="0 0 24 44"><path d="M12 3 C11 14 13 26 12 38 M5 31 C8 35 10 38 12 41 C14 38 16 35 19 31" fill="none"/></svg>
+        </p>
+      </section>
+
+      <section class="sheet letter-sheet" aria-label="Your letter">
+        <h2 class="hand section-title">first, open this</h2>
+        <div class="envelope-wrap">
+          <button class="envelope" id="envelopeBtn" type="button" aria-expanded="false" aria-controls="letter">
+            <span class="env-back"></span>
+            <span class="env-letter-peek"></span>
+            <span class="env-flap"></span>
+            <span class="env-front"></span>
+            <span class="env-seal hand">for you</span>
+          </button>
+          <p class="hand tap-hint">( tap the envelope )</p>
+        </div>
+        <article class="letter" id="letter">
+          <p class="hand letter-greeting">[[Dear ___ ,]]</p>
+          <p>[[Paragraph one — your words. What happened, in your own voice, no engineering metaphors required.]]</p>
+          <p>[[Paragraph two — what she means to you. Specific beats generic: name the small things.]]</p>
+          <p>[[Paragraph three — what you'll do differently, and the promise you're actually keeping.]]</p>
+          <p class="hand letter-sign">[[ — your signature ]]</p>
+        </article>
+        <figure class="culprit spot-1 reveal">
+          <img src="assets/images/for-her/culprit.jpg" alt="Caricature of Ambrose kneeling with begging puppy eyes and a single tear.">
+          <figcaption class="hand">the culprit. exhibit B.</figcaption>
+        </figure>
+      </section>
+
+      <section class="sheet" aria-label="A short history of us">
+        <h2 class="hand section-title">the commit history of us</h2>
+        <ol class="commits">
+          <li class="reveal"><code class="hash">c0ffee1</code><span class="commit-text">[[feat: the day we met — what you remember about it]]</span></li>
+          <li class="reveal"><code class="hash">10ve42</code><span class="commit-text">[[fix: the first time you made me laugh until it hurt]]</span></li>
+          <li class="reveal"><code class="hash">a11ce7</code><span class="commit-text">[[chore: a small ordinary day with her that you replay often]]</span></li>
+          <li class="reveal"><code class="hash">f00e17</code><span class="commit-text">[[docs: today — me, saying the quiet part out loud]]</span></li>
+        </ol>
+        <figure class="culprit spot-2 reveal">
+          <img src="assets/images/for-her/culprit.jpg" alt="Caricature of Ambrose begging with puppy eyes." loading="lazy">
+          <figcaption class="hand">he wrote every commit himself</figcaption>
+        </figure>
+        <p class="hand aside">status: still merging, every day. no conflicts worth keeping.</p>
+      </section>
+
+      <section class="sheet photos-sheet" aria-label="Photos of her">
+        <h2 class="hand section-title">exhibit A: you, being you</h2>
+        <div class="polaroids">
+          <figure class="polaroid reveal">
+            <img src="assets/images/for-her/cartoon-1.jpg" alt="Hand-drawn cartoon of her and her reflection smiling in a blue-and-white striped mirror room." loading="lazy">
+            <figcaption class="hand">[[caption — the striped room, doubled]]</figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="assets/images/for-her/cartoon-2.jpg" alt="Hand-drawn cartoon of her smiling softly from the back seat of a car on a rainy day." loading="lazy">
+            <figcaption class="hand">[[caption — rainy-day passenger seat]]</figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="assets/images/for-her/cartoon-3.jpg" alt="Hand-drawn cartoon of her laughing at the camera by a clear blue lake, tongue out." loading="lazy">
+            <figcaption class="hand">[[caption — the lake, the laugh]]</figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="assets/images/for-her/cartoon-4.jpg" alt="Hand-drawn cartoon of her beaming in the stands at a football stadium." loading="lazy">
+            <figcaption class="hand">[[caption — match day, winning already]]</figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="assets/images/for-her/cartoon-5.jpg" alt="Hand-drawn cartoon of her standing under a starburst of city lights on a wet night street." loading="lazy">
+            <figcaption class="hand">[[caption — the night the city lit up for you]]</figcaption>
+          </figure>
+          <figure class="polaroid reveal">
+            <img src="assets/images/for-her/cartoon-6.jpg" alt="Hand-drawn cartoon of her laughing with her eyes closed in a satin dress at dinner." loading="lazy">
+            <figcaption class="hand">[[caption — that laugh, mid-dinner]]</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="sheet" aria-label="Reasons">
+        <h2 class="hand section-title">a few of the reasons (abridged)</h2>
+        <ul class="reasons">
+          <li class="reveal"><span class="check" aria-hidden="true"></span>[[reason one — specific, small, true]]</li>
+          <li class="reveal"><span class="check" aria-hidden="true"></span>[[reason two — the one she would never say about herself]]</li>
+          <li class="reveal"><span class="check" aria-hidden="true"></span>[[reason three — the one that surprised you most]]</li>
+        </ul>
+        <p class="hand aside">full list available on request. it does not fit in this repository.</p>
+      </section>
+
+      <section class="finale" aria-label="One last thing">
+        <h2 class="hand section-title">one last thing</h2>
+        <p class="finale-line">[[your closing line — the one sentence you want her to keep.]]</p>
+        <figure class="culprit spot-3 reveal">
+          <img src="assets/images/for-her/culprit.jpg" alt="Caricature of Ambrose on his knees, begging with teary puppy eyes." loading="lazy">
+          <figcaption class="hand">please accept these hearts as tribute</figcaption>
+        </figure>
+        <button class="big-heart" id="bigHeart" type="button" aria-label="Send you all the hearts">
+          <svg class="doodle draw" viewBox="0 0 100 92" aria-hidden="true">
+            <path d="M50 84 C20 62 8 44 8 29 C8 15 18 6 30 6 C39 6 47 11 50 19 C53 11 61 6 70 6 C82 6 92 15 92 29 C92 44 80 62 50 84 Z" fill="none"/>
+          </svg>
+        </button>
+        <p class="hand tap-hint">( go on, press it )</p>
+        <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+        <p class="sign-off hand">hand-coded, with love — [[your name]]</p>
+        <p class="build-tag">built like all my best work: for an audience of one.</p>
+      </section>
+    </main>
+    <script src="for-you-143.js?v=2"></script>
+  </body>
+</html>
